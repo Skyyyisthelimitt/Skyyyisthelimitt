@@ -1,9 +1,9 @@
-# Hi there, I'm Angelo Sosa 👋
+# Hi there, I'm Angelo Sosa
 ### Full-Stack Developer & Web3 Enthusiast
 
 I specialize in building sleek, modern, and high-performance applications. I enjoy blending bold aesthetics with powerful functionality—whether it's Next.js, AI integrations, or Web3 tooling.
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 **Languages & Frameworks:**
 
@@ -21,26 +21,22 @@ I specialize in building sleek, modern, and high-performance applications. I enj
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## 🚀 Featured Projects
+## Featured Projects
 
 - **[SnowPropDeals](https://snowpropdeals.com/)** - Curated deals hub for futures prop traders with admin dashboards and B2B flows.
 - **[Nagare](https://nagareflow.vercel.app/)** - Neo-brutalist productivity platform with Gemini AI and YouTube integration.
 - **[WEB3 Wizard](https://web3mngr.vercel.app/login)** - The ultimate OS for Web3 natives, featuring multi-chain portfolio tracking and whitelist management.
 - **[Meowgram](https://meowgram.vercel.app/)** - A wholesome, cat-focused social media app.
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div style="display: flex; gap: 10px;">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=Skyyyisthelimitt&show_icons=true&theme=radical&hide_border=true" alt="Angelo's GitHub stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Skyyyisthelimitt&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
 </div>
 
-## 📫 Connect with me
+## Connect with me
 
-[<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />](https://www.linkedin.com/in/markangelososa/)
-[<img align="left" alt="X / Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />](https://x.com/0xSkyisthelimit)
-
-<br />
-<br />
-
-Feel free to reach out via email: [markgelooo14@gmail.com](mailto:markgelooo14@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/markangelososa/)
+- [X / Twitter](https://x.com/0xSkyisthelimit)
+- Email: [markgelooo14@gmail.com](mailto:markgelooo14@gmail.com)
