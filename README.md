@@ -31,8 +31,8 @@ I specialize in building sleek, modern, and high-performance applications. I enj
 ## 📊 GitHub Stats
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Skyyyisthelimitt&show_icons=true&theme=radical&hide_border=true" alt="Angelo's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Skyyyisthelimitt&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Skyyyisthelimitt&show_icons=true&theme=radical&hide_border=true" alt="Angelo's GitHub stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Skyyyisthelimitt&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
 </div>
 
 ## 📫 Connect with me
