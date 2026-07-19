@@ -1,7 +1,8 @@
 # Hi there, I'm Angelo Sosa
+
 ### Full-Stack Developer & Web3 Enthusiast
 
-I specialize in building sleek, modern, and high-performance applications. I enjoy blending bold aesthetics with powerful functionality—whether it's Next.js, AI integrations, or Web3 tooling.
+I specialize in building modern websites by combining clean development with intuitive design. Beyond the frontend, I build automated workflows that turn complex problems into efficient digital solutions.
 
 ## Tech Stack & Tools
 
